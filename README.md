@@ -12,6 +12,11 @@ Here is a professional, production-ready overhaul for your `README.md`. It eleva
 
 A modern, high-conversion responsive landing page for **SnapClass**—an AI-powered biometric attendance platform tailored for modern educational institutions. This repository contains the Flask-served static frontend designed to demonstrate the core value proposition, workflow capabilities, and underlying tech stack of the SnapClass ecosystem.
 
+Here The link👁️:-
+```
+https://sc-landing-page-wheat.vercel.app/
+```
+
 🔗 **Live Application Core:** [Launch SnapClass Web App](https://snapclass-beducated.streamlit.app/)
 
 ---
