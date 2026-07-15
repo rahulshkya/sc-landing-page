@@ -1,8 +1,9 @@
 Here is a professional, production-ready overhaul for your `README.md`. It elevates the tone, uses clean Markdown formatting for scannability, adds badges, and restructures the sections to match modern open-source and enterprise standards.
 
 ---
+<img width="1862" height="838" alt="Image" src="https://github.com/user-attachments/assets/9cd220cf-c9d5-448c-a587-1dcf94a58396" />
 
-```markdown
+
 # SnapClass Frontend Landing Page
 
 [![Python Version](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
@@ -14,7 +15,7 @@ A modern, high-conversion responsive landing page for **SnapClass**—an AI-powe
 🔗 **Live Application Core:** [Launch SnapClass Web App](https://snapclass-beducated.streamlit.app/)
 
 ---
-
+<img width="1862" height="838" alt="Image" src="https://github.com/user-attachments/assets/46e5de81-ae2b-4b24-912e-6a6b967c91ee" />
 ## 🚀 Key Highlights & Features
 
 *   **Modern UX Architecture:** Sleek, single-page marketing experience utilizing sticky navigation with smooth-scroll section anchors.
@@ -25,6 +26,7 @@ A modern, high-conversion responsive landing page for **SnapClass**—an AI-powe
 
 ---
 
+<img width="1858" height="852" alt="Image" src="https://github.com/user-attachments/assets/33eec2b8-0df5-46b1-85b1-b904dcbd3bdc" />
 ## 🛠️ Technology Stack
 
 ### Frontend & Design
@@ -108,7 +110,7 @@ python app.py
 ```
 
 Open your browser and navigate to: **`http://127.0.0.1:5000/`**
-
+<img width="1845" height="843" alt="Image" src="https://github.com/user-attachments/assets/13f7d420-4b65-4b00-bb47-c85b93c68625" />
 ---
 
 ## 🗺️ System Interface & User Workflows
@@ -123,12 +125,10 @@ Open your browser and navigate to: **`http://127.0.0.1:5000/`**
 ### 👩‍🏫 Educator Operations Architecture
 
 A modular walkthrough demonstrating the complete administrator experience:
-
+=
 1. **Authentication & Profile Management**
 * *Portal Access:* `register or login teacher.png`
 * *Operational HQ:* `teacher dashboard.png`
-
-
 2. **Biometric Class Session Control**
 * *Launchpad:* `Quick actions teachers.png`
 * *Computer Vision Capture:* `capture or upload photos.png` & `upload multiple photos.png`
